@@ -1,0 +1,53 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Build output
+/dist/
+/build/
+coverage/
+
+# Misc
+*.tgz
+*.swp
+*.bak
+*.tmp
+
+# Local history
+.history/
+
+# Optional: ignore lock files if not needed
+# package-lock.json
+yarn.lock
+# pnpm-lock.yaml
+
+# Ignore output of common tools
+*.tsbuildinfo
+
+# Ignore generated files in web projects
+*.cache/
+.cache/
+
+# Ignore test coverage
+coverage/
